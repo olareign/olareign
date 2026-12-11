@@ -7,7 +7,6 @@
 </p>
 
 <p align="center">
-  <strong>Open to backend roles, remote or in Nigeria, from January 2027.</strong><br>
   <a href="mailto:abdulrasaqolarewaju88@gmail.com">Email</a> ·
   <a href="https://www.linkedin.com/in/abdulrasaq-taofeeq-olarewaju">LinkedIn</a> ·
   <a href="https://abdulrasaq-taofeeq.vercel.app">Portfolio</a> ·
