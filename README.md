@@ -1,97 +1,57 @@
 <h1 align="center">Abdulrasaq Taofeeq Olarewaju</h1>
 
 <p align="center">
-  <strong>Full-Stack Engineer &amp; Technical Author</strong><br>
-  I build production web products with TypeScript and Next.js — and write the books that teach engineers to do the same.
+  <strong>Backend Engineer · Development Team Lead</strong><br>
+  Node.js · TypeScript · NestJS · PostgreSQL · Redis · BullMQ<br>
+  Ilorin, Nigeria · remote
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abdulrasaq-taofeeq-olarewaju"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="https://abdulrasaq.netlify.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-abdulrasaq.netlify.app-111111?style=flat-square&logo=firefoxbrowser&logoColor=white"></a>
-  <a href="https://abdulrasaq.hashnode.dev"><img alt="Blog" src="https://img.shields.io/badge/Blog-Hashnode-2962FF?style=flat-square&logo=hashnode&logoColor=white"></a>
-  <a href="mailto:abdulrasaqolarewaju88@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=flat-square&logo=gmail&logoColor=white"></a>
+  <strong>Open to backend roles, remote or in Nigeria, from January 2027.</strong><br>
+  <a href="mailto:abdulrasaqolarewaju88@gmail.com">Email</a> ·
+  <a href="https://www.linkedin.com/in/abdulrasaq-taofeeq-olarewaju">LinkedIn</a> ·
+  <a href="https://abdulrasaq-taofeeq.vercel.app">Portfolio</a> ·
+  <a href="https://dosinex.com">Dosinex</a>
 </p>
 
 ---
 
-### Currently
+I design and ship APIs, data models and background jobs in TypeScript, and I lead a development team at Tobams Group. 4+ years in production. I test against real databases, keep schema changes in migrations, and build in rate limits, logging and CI checks from the start.
 
-- 🚀 **Development Team Lead** at [Tobams Group](https://tobamsgroup.com) (UK, remote) — leading a team of 10+, shipping across the Nexus, RLK, RLM, and Rareeat platforms
-- 🛠️ **Software Engineer & Tutor** at Pacifylabs — own SafePick (child pickup authorization platform) end-to-end and build Rakuxon Care, SCIMS, EduMimi, and KudiPay while mentoring 20+ learners
+### Dosinex · my own product · [dosinex.com](https://dosinex.com) · [code](https://github.com/olareign/dosinex)
 
-### What I do
+A portfolio page, a downloadable CV, AI that tailors the CV to a job, and an inbox for enquiries, for any profession.
 
-I work end-to-end: designing the data model, building the API, and shipping the interface. Most of my recent work is **Next.js + TypeScript** product engineering — marketing sites, booking platforms, and commerce apps deployed on Vercel — with backend services in **Node.js/NestJS** and **Go**.
+- Next.js web app and a NestJS API in one Turborepo, sharing one Postgres database (Neon) through a shared package with its own migration runner
+- BullMQ jobs on Redis for scheduled reminders, and Redis rate limits and counters on the web side
+- AI tailoring with strict structured output: a free model for everyone, Claude for paid accounts
+- Moving modules from the web app into the API one at a time
+- About 100 test files (Vitest)
 
-Alongside the engineering, I write technical books for developers making the jump from "can code" to "ships software."
+### ajo-api · backend for a savings app · [code](https://github.com/olareign/ajo-api)
 
-### Tech
+NestJS API and worker for Àjọ, a savings app for rotating savings groups (àjọ, èsúsú) at home and abroad.
 
-**Languages** &nbsp;·&nbsp; TypeScript · JavaScript · Go · Python · C# · SQL
+- Ledger, wallet, payments, currency exchange, KYC and the group savings engine
+- PostgreSQL through TypeORM, schema changed only by migrations, and a BullMQ worker as its own process
+- Rate limits held across instances with an atomic Redis script; no CORS, the web app reaches the API through its own server
+- About 100 test files, with integration tests on real Postgres and Redis (Testcontainers)
+- CI runs a dependency audit, Gitleaks and CodeQL, and checks the OpenAPI contract
+- Web client, spec and threat model: [olareign/Ajo](https://github.com/olareign/Ajo)
 
-**Frontend** &nbsp;·&nbsp; React · Next.js · Tailwind CSS · HTML · CSS
+### Work
 
-**Backend** &nbsp;·&nbsp; Node.js · NestJS · Express · REST · GraphQL
+- **Development Team Lead, Tobams Group** (2023 – now). I lead the development team and own delivery of AI-based learning products, from API design to testing and deployment. I interview and mentor engineers.
+- **Full-Stack Developer, Pacifylabs** (2022 – 2026). I built SafePick (child pickup authorization) and the Rakuxon products, and worked on the backend of KudiPay, SCIMS and EduMimi. I taught JavaScript and mentored junior developers.
 
-**Data** &nbsp;·&nbsp; PostgreSQL · MongoDB · Redis
+### Stack
 
-**Platform** &nbsp;·&nbsp; Vercel · AWS · Netlify · Render · Docker · Git &amp; GitHub Actions
+**Backend** · Node.js · TypeScript · NestJS · Express · REST · OpenAPI<br>
+**Data and queues** · PostgreSQL · MongoDB · MySQL · Redis · BullMQ<br>
+**Testing and CI** · Vitest · Jest · Testcontainers · GitHub Actions · Docker<br>
+**AI** · OpenAI and Claude APIs, structured output · learning Python for AI engineering<br>
+**Frontend and hosting** · React · Next.js · Vercel · Render · AWS S3
 
-**AI** &nbsp;·&nbsp; OpenAI API · LLM-backed product features
+### Also
 
-### Selected work
-
-**Client & product work**
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **[Rakuxon Care](https://github.com/olareign/rakuxon-care)** · [live](https://rakuxon-care.vercel.app) | Marketing site for a UK care-sector brand spanning CQC-registered home care and B2B care-business enablement | Next.js · TypeScript · Headless CMS |
-| **[Pacifylabs](https://github.com/olareign/pacifylabs-project)** | Project built for Pacifylabs | TypeScript |
-| **[TERM](https://github.com/olareign/term-FE)** | Track, Engage, Report, Monitor — front end for the [TERM platform](https://github.com/olareign/track-engage-report-monitor-TERM) | TypeScript |
-
-**Full-stack applications**
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **Furniture Store** — [frontend](https://github.com/olareign/furniture-project-FE) · [backend](https://github.com/olareign/furniture-project-BE) | Furniture project, split across separate front-end and back-end repositories | TypeScript · Node.js |
-| **[BookMyTime](https://github.com/olareign/bookmytime)** | Appointment booking platform | TypeScript |
-| **[Ecommerce App](https://github.com/olareign/Ecommerce-App)** · [live](https://ecommerce-app-tau-three.vercel.app) | Storefront application | TypeScript |
-| **[Digital Certification System](https://github.com/olareign/digital-certification-system)** | Issuing and verifying digital certificates | — |
-| **[Spotify Application](https://github.com/olareign/Spotify-application)** | Music client built on the Spotify API | — |
-
-**Backend & APIs**
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **[Blog App with NestJS](https://github.com/olareign/Blog-App-with-Nestjs)** | Blogging backend built on NestJS | NestJS · TypeScript |
-| **[Ecommerce API](https://github.com/olareign/ECOMMERCE-API)** | Commerce REST API | Node.js · Express |
-| **[JobSter API](https://github.com/olareign/JobSter-API-app)** | Job-tracking API | Node.js · Express |
-| **[RESTful API with User Authentication](https://github.com/olareign/RESTful-API-with-User-Authentication)** | Auth-backed REST service | Node.js · Express |
-| **[Stock Manager](https://github.com/olareign/stock-manager)** | Inventory management service | JavaScript |
-
-**Foundations**
-
-Systems and low-level work from my ALX Software Engineering programme — [C programming](https://github.com/olareign/alx-low_level_programming) and [system engineering & DevOps](https://github.com/olareign/alx-system_engineering-devops).
-
-### Books I've written
-
-Each title ships with a public companion repository containing every project built in the book. The book itself is delivered as a PDF after purchase.
-
-| Title | Companion code |
-| --- | --- |
-| **Python Before AI** — nine projects for future AI engineers | [repo](https://github.com/olareign/Python-Before-AI-Nine-Projects-for-Future-AI-Engineers) |
-| **React to Engineer** | [repo](https://github.com/olareign/React-to-Engineer) |
-| **The Server Side of Next.js** | [repo](https://github.com/olareign/The-Server-Side-of-Next.js) |
-| **C# for TypeScript Engineers** | [repo](https://github.com/olareign/CSharp-for-TypeScript-Engineers) |
-
-📘 &nbsp;**[Get the books → selar.com/4f67n6cq4u](https://selar.com/4f67n6cq4u)**
-
-### Writing
-
-I publish notes on architecture, TypeScript, and the server side of the web at **[abdulrasaq.hashnode.dev](https://abdulrasaq.hashnode.dev)**.
-
-### Get in touch
-
-Open to collaborating on ambitious web products and to speaking with teams building something hard.
-
-📫 &nbsp;[abdulrasaqolarewaju88@gmail.com](mailto:abdulrasaqolarewaju88@gmail.com) &nbsp;·&nbsp; 💼 &nbsp;[LinkedIn](https://www.linkedin.com/in/abdulrasaq-taofeeq-olarewaju) &nbsp;·&nbsp; 🌐 &nbsp;[Portfolio](https://abdulrasaq.netlify.app)
+**System Design Studio**, my learning platform for system design, is in progress. I've written four books for developers, each with a public code repo: [Python Before AI](https://github.com/olareign/Python-Before-AI-Nine-Projects-for-Future-AI-Engineers), [The Server Side of Next.js](https://github.com/olareign/The-Server-Side-of-Next.js), [React to Engineer](https://github.com/olareign/React-to-Engineer) and [C# for TypeScript Engineers](https://github.com/olareign/CSharp-for-TypeScript-Engineers).
